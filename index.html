@@ -296,6 +296,73 @@
       padding: 1px 5px;
       border-radius: 4px;
     }
+
+    @media print {
+      @page {
+        size: A4;
+        margin: 11mm 12mm;
+      }
+
+      body {
+        background: #ffffff;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+        font-size: 12.5px;
+        line-height: 1.42;
+      }
+
+      .wrap {
+        max-width: none;
+        padding: 0;
+      }
+
+      nav.quick-nav {
+        display: none;
+      }
+
+      header { margin-bottom: 10px; }
+      h1 { font-size: 22px; margin-bottom: 4px; }
+      .subtitle { font-size: 12.5px; }
+      .banner { padding: 8px 12px; margin-bottom: 10px; font-size: 12.5px; }
+
+      .table-wrap {
+        overflow: visible;
+        margin-bottom: 12px;
+        break-inside: avoid;
+      }
+
+      table {
+        min-width: 0;
+        font-size: 11.5px;
+      }
+
+      th, td { padding: 6px 8px; }
+
+      .card {
+        padding: 12px 14px;
+        margin-bottom: 10px;
+        box-shadow: none;
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      .card-head { margin-bottom: 7px; padding-bottom: 6px; }
+      .card-title { font-size: 15.5px; }
+      .meta-grid { gap: 5px; font-size: 12px; }
+      .row { grid-template-columns: 92px 1fr; }
+      .label { font-size: 11.5px; }
+      .itinerary { margin-top: 8px; padding: 7px 10px; font-size: 11.8px; }
+      .note { font-size: 11.5px; padding: 5px 8px; }
+
+      .checklist {
+        margin-top: 10px;
+        padding: 10px 12px;
+        font-size: 12px;
+        break-inside: avoid;
+      }
+
+      footer { margin-top: 10px; font-size: 10.5px; }
+    }
   </style>
 </head>
 <body>
@@ -332,31 +399,31 @@
         <tbody>
           <tr>
             <td><strong>1. MONDI Oberstaufen</strong></td>
-            <td>~850–1.150 €<br><small>(FeWo / Selbstv.)</small></td>
-            <td>Vollausstattung + Küche + Aquaria 30–34 °C</td>
-            <td>1x Umstieg · ~6–6,5 Std.</td>
-            <td>5 Min. Taxi/Bus (1,3 km)</td>
+            <td>~850–1.150&nbsp;€<br><small>(FeWo / Selbstv.)</small></td>
+            <td>Vollausstattung + Küche + Aquaria 30–34&nbsp;°C</td>
+            <td>1x Umstieg · ~6–6,5&nbsp;Std.</td>
+            <td>5&nbsp;Min. Taxi/Bus (1,3&nbsp;km)</td>
           </tr>
           <tr>
             <td><strong>2. JUFA Kempten</strong></td>
-            <td>~650–850 €<br><small>(inkl. Frühst. + Bad)</small></td>
-            <td>34 °C CamboMare (5 m) + Baby-Spielzimmer</td>
-            <td>1x Umstieg · ~5,5–6 Std.</td>
-            <td>5 Min. Taxi / Bus 7 &amp; 9</td>
+            <td>~650–850&nbsp;€<br><small>(inkl. Frühst. + Bad)</small></td>
+            <td>34&nbsp;°C CamboMare (5&nbsp;m) + Baby-Spielzimmer</td>
+            <td>1x Umstieg · ~5,5–6&nbsp;Std.</td>
+            <td>5&nbsp;Min. Taxi / Bus 7 &amp; 9</td>
           </tr>
           <tr>
             <td><strong>3. aja Garmisch</strong></td>
-            <td>~1.150–1.450 €<br><small>(Mo–Fr ~760–960 €)</small></td>
+            <td>~1.150–1.450&nbsp;€<br><small>(Mo–Fr ~760–960&nbsp;€)</small></td>
             <td>30-cm-Kinderpool + Spielzimmer + Alpenstadt</td>
-            <td>1x Umstieg · ~5,5–6 Std.</td>
-            <td>5 Min. zu Fuß (400 m)</td>
+            <td>1x Umstieg · ~5,5–6&nbsp;Std.</td>
+            <td>5&nbsp;Min. zu Fuß (400&nbsp;m)</td>
           </tr>
           <tr>
             <td><strong>4. Ferienhof Brutscher</strong></td>
-            <td>~520–630 €<br><small>(FeWo / Selbstv.)</small></td>
+            <td>~520–630&nbsp;€<br><small>(FeWo / Selbstv.)</small></td>
             <td>Stalltiere + Gitterbett/Wickelauflage + flaches Tal</td>
-            <td>1–2x Umstieg · ~7–8 Std.</td>
-            <td>Hof-Abholung / 15–20 Min.</td>
+            <td>1–2x Umstieg · ~7–8&nbsp;Std.</td>
+            <td>Hof-Abholung / 15–20&nbsp;Min.</td>
           </tr>
         </tbody>
       </table>
